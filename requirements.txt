@@ -1,0 +1,4 @@
+# Runtime dependencies: Python 3.10+ standard library only (zero external runtime packages)
+
+# Development & testing
+pytest>=8.0.0
