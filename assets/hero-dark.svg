@@ -128,8 +128,8 @@
 
       <!-- Tile 4 -->
       <rect x="142" y="44" width="130" height="36" rx="7" fill="#141C2B" stroke="#1D2638" stroke-width="1"/>
-      <text x="152" y="60" fill="#6EE7B7" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12" font-weight="700">248 Tests</text>
-      <text x="152" y="74" fill="#64748B" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="9.5">7/7 Green CI · 0 Leaks</text>
+      <text x="152" y="60" fill="#6EE7B7" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12" font-weight="700">347 Tests</text>
+      <text x="152" y="74" fill="#64748B" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="9.5">8/8 Green CI · 0 Leaks</text>
     </g>
   </g>
 

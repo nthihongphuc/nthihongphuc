@@ -62,7 +62,7 @@
     <rect x="18" y="174" width="844" height="28" rx="6" fill="#F6F8FA" stroke="#D0D7DE" stroke-width="1"/>
     <circle cx="33" cy="188" r="3" fill="#1A7F37"/>
     <text x="44" y="192" fill="#24292F" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" font-weight="600">pre_push_leak_guard.py</text>
-    <text x="848" y="192" text-anchor="end" fill="#57606A" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.2">Strict secret, RFC 1918 IP &amp; dump scanner · 7/7 GitHub Actions CI</text>
+    <text x="848" y="192" text-anchor="end" fill="#57606A" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.2">Strict secret, RFC 1918 IP &amp; dump scanner · 8/8 GitHub Actions CI</text>
   </g>
 
   <rect x="1" y="1" width="878" height="216" rx="10" fill="none" stroke="#D0D7DE" stroke-width="1"/>

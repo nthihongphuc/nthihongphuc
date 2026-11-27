@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="432" height="178" viewBox="0 0 432 178" role="img" aria-labelledby="card-2-cdc-dark-t card-2-cdc-dark-d">
   <title id="card-2-cdc-dark-t">dataops-cdc-platform-blueprint — DATAOPS · CDC · DBT</title>
-  <desc id="card-2-cdc-dark-d">Liquibase zero-downtime CI/CD linter, real-time Debezium → ClickHouse streaming CDC, dbt-clickhouse &amp; YAML contracts. 443ms live CDC · 42/42 dbt checks · 0.00 OLTP↔OLAP drift</desc>
+  <desc id="card-2-cdc-dark-d">Liquibase zero-downtime linter (ZD001-007), live Debezium → ClickHouse CDC + schema evolution, dbt &amp; YAML contracts. 443ms CDC · 0-restart ADD COLUMN · 42/42 dbt · 40 pytest</desc>
 
   <defs>
     <clipPath id="clip-card-2-cdc-dark">
@@ -29,14 +29,14 @@
     <line x1="18" y1="44" x2="414" y2="44" stroke="#21262D" stroke-width="1"/>
 
     <!-- Practical 2-line Engineering Description -->
-    <text x="18" y="66" fill="#C9D1D9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12">Liquibase zero-downtime CI/CD linter, real-time Debezium →</text>
-    <text x="18" y="83" fill="#C9D1D9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12">ClickHouse streaming CDC, dbt-clickhouse &amp; YAML contracts.</text>
+    <text x="18" y="66" fill="#C9D1D9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12">Liquibase zero-downtime linter (ZD001-007), live Debezium →</text>
+    <text x="18" y="83" fill="#C9D1D9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12">ClickHouse CDC + schema evolution, dbt &amp; YAML contracts.</text>
 
     <!-- Clean Neutral Monospace Verified Evidence Bar (no bright neon fill) -->
     <rect x="18" y="99" width="396" height="26" rx="5" fill="#0B0F15" stroke="#21262D" stroke-width="1"/>
     <text x="28" y="116" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.4">
       <tspan fill="#58A6FF" font-weight="700">› </tspan>
-      <tspan fill="#8B949E">443ms live CDC · 42/42 dbt checks · 0.00 OLTP↔OLAP drift</tspan>
+      <tspan fill="#8B949E">443ms CDC · 0-restart ADD COLUMN · 42/42 dbt · 40 pytest</tspan>
     </text>
 
     <!-- Bottom Metadata Row (authentic GitHub-style dot + clean stack text) -->

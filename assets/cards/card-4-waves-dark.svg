@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="432" height="178" viewBox="0 0 432 178" role="img" aria-labelledby="card-4-waves-dark-t card-4-waves-dark-d">
   <title id="card-4-waves-dark-t">mssql-wave-migration-kit — SQL SERVER · CUTOVER</title>
-  <desc id="card-4-waves-dark-d">Read-only DMV collector, cross-DB dependency graph (Tarjan SCC), DBA-approved waves.yml &amp; AST-verified dbatools scripts. Tail-log NORECOVERY · dbatools 2.x · 0 PowerShell AST errors</desc>
+  <desc id="card-4-waves-dark-d">Read-only DMV collector, Tarjan SCC wave planner, LPT cutover SLA estimator &amp; AST-verified dbatools scripts. LPT SLA Estimator · dbatools 2.x · 0 AST err · 54 pytest</desc>
 
   <defs>
     <clipPath id="clip-card-4-waves-dark">
@@ -29,14 +29,14 @@
     <line x1="18" y1="44" x2="414" y2="44" stroke="#21262D" stroke-width="1"/>
 
     <!-- Practical 2-line Engineering Description -->
-    <text x="18" y="66" fill="#C9D1D9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12">Read-only DMV collector, cross-DB dependency graph (Tarjan</text>
-    <text x="18" y="83" fill="#C9D1D9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12">SCC), DBA-approved waves.yml &amp; AST-verified dbatools scripts.</text>
+    <text x="18" y="66" fill="#C9D1D9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12">Read-only DMV collector, Tarjan SCC wave planner, LPT</text>
+    <text x="18" y="83" fill="#C9D1D9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12">cutover SLA estimator &amp; AST-verified dbatools scripts.</text>
 
     <!-- Clean Neutral Monospace Verified Evidence Bar (no bright neon fill) -->
     <rect x="18" y="99" width="396" height="26" rx="5" fill="#0B0F15" stroke="#21262D" stroke-width="1"/>
     <text x="28" y="116" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.4">
       <tspan fill="#58A6FF" font-weight="700">› </tspan>
-      <tspan fill="#8B949E">Tail-log NORECOVERY · dbatools 2.x · 0 PowerShell AST errors</tspan>
+      <tspan fill="#8B949E">LPT SLA Estimator · dbatools 2.x · 0 AST err · 54 pytest</tspan>
     </text>
 
     <!-- Bottom Metadata Row (authentic GitHub-style dot + clean stack text) -->

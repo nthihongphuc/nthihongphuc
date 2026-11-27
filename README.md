@@ -7,10 +7,10 @@
 </div>
 
 <p align="center">
+  <a href="https://nthihongphuc.github.io"><img src="https://img.shields.io/badge/Portfolio_Hub-nthihongphuc.github.io-0969DA?style=flat-square&labelColor=161B22&logo=astro&logoColor=white" alt="Portfolio Website" height="24" /></a>&nbsp;
   <a href="https://www.linkedin.com/in/nthphuc/"><img src="https://img.shields.io/badge/LinkedIn-nthphuc-0A66C2?style=flat-square&labelColor=161B22&logo=linkedin&logoColor=white" alt="LinkedIn" height="24" /></a>&nbsp;
-  <a href="mailto:nthphuc0503@gmail.com"><img src="https://img.shields.io/badge/Email-nthphuc0503%40gmail.com-0969DA?style=flat-square&labelColor=161B22&logo=gmail&logoColor=white" alt="Email" height="24" /></a>&nbsp;
-  <a href="https://github.com/nthihongphuc?tab=repositories"><img src="https://img.shields.io/badge/Repositories-6_Public_Labs-30363D?style=flat-square&labelColor=161B22&logo=github&logoColor=white" alt="Repositories" height="24" /></a>&nbsp;
-  <a href="https://github.com/nthihongphuc/nthihongphuc/actions/workflows/ci.yml"><img src="https://img.shields.io/badge/CI-7%2F7_Passing-238636?style=flat-square&labelColor=161B22&logo=githubactions&logoColor=white" alt="CI Status" height="24" /></a>
+  <a href="mailto:nthphuc0503@gmail.com"><img src="https://img.shields.io/badge/Email-nthphuc0503%40gmail.com-30363D?style=flat-square&labelColor=161B22&logo=gmail&logoColor=white" alt="Email" height="24" /></a>&nbsp;
+  <a href="https://github.com/nthihongphuc/nthihongphuc/actions/workflows/ci.yml"><img src="https://img.shields.io/badge/CI-8%2F8_Passing-238636?style=flat-square&labelColor=161B22&logo=githubactions&logoColor=white" alt="CI Status" height="24" /></a>
 </p>
 
 > Most of my day-to-day production work lives in private company repositories. Below are clean-room labs, migration utilities, and automation tools built around problems I actually deal with across SQL Server, PostgreSQL, Oracle, and ClickHouse.
@@ -94,19 +94,20 @@
 ---
 
 <details>
-<summary><strong>Live CI Matrix &amp; Pre-Push Security Tooling</strong> — 7/7 GitHub Actions + <code>pre_push_leak_guard.py</code></summary>
+<summary><strong>Live CI Matrix &amp; Pre-Push Security Tooling</strong> — 8/8 GitHub Actions + <code>pre_push_leak_guard.py</code></summary>
 
 <br/>
 
 | Repository | Live CI | Automated Scope |
 | :--- | :---: | :--- |
-| [pg-ha-pitr-observability-lab](https://github.com/nthihongphuc/pg-ha-pitr-observability-lab) | [![CI](https://github.com/nthihongphuc/pg-ha-pitr-observability-lab/actions/workflows/ci.yml/badge.svg)](https://github.com/nthihongphuc/pg-ha-pitr-observability-lab/actions/workflows/ci.yml) | 9 `pytest` + Docker Compose + Prom/Grafana guards |
-| [dataops-cdc-platform-blueprint](https://github.com/nthihongphuc/dataops-cdc-platform-blueprint) | [![CI](https://github.com/nthihongphuc/dataops-cdc-platform-blueprint/actions/workflows/dataops-ci.yml/badge.svg)](https://github.com/nthihongphuc/dataops-cdc-platform-blueprint/actions/workflows/dataops-ci.yml) | 35 `pytest` + Zero-Downtime Linter + Data Contracts |
-| [mssql-to-pg-parity-kit](https://github.com/nthihongphuc/mssql-to-pg-parity-kit) | [![CI](https://github.com/nthihongphuc/mssql-to-pg-parity-kit/actions/workflows/ci.yml/badge.svg)](https://github.com/nthihongphuc/mssql-to-pg-parity-kit/actions/workflows/ci.yml) | 63 `pytest` + 13 `sqlglot` Catalog Queries + CLI |
-| [mssql-wave-migration-kit](https://github.com/nthihongphuc/mssql-wave-migration-kit) | [![CI](https://github.com/nthihongphuc/mssql-wave-migration-kit/actions/workflows/ci.yml/badge.svg)](https://github.com/nthihongphuc/mssql-wave-migration-kit/actions/workflows/ci.yml) | 27 `pytest` + PowerShell AST + CLI Generator |
-| [db-ops-automation-airflow](https://github.com/nthihongphuc/db-ops-automation-airflow) | [![CI](https://github.com/nthihongphuc/db-ops-automation-airflow/actions/workflows/ci.yml/badge.svg)](https://github.com/nthihongphuc/db-ops-automation-airflow/actions/workflows/ci.yml) | 35 `pytest` + Airflow DAG AST + `sqlglot` |
-| [oracle-dba-security-tuning-lab](https://github.com/nthihongphuc/oracle-dba-security-tuning-lab) | [![CI](https://github.com/nthihongphuc/oracle-dba-security-tuning-lab/actions/workflows/ci.yml/badge.svg)](https://github.com/nthihongphuc/oracle-dba-security-tuning-lab/actions/workflows/ci.yml) | 40 `pytest` + Oracle Security/XPLAN/RMAN Hygiene |
-| [nthihongphuc](https://github.com/nthihongphuc/nthihongphuc) | [![CI](https://github.com/nthihongphuc/nthihongphuc/actions/workflows/ci.yml/badge.svg)](https://github.com/nthihongphuc/nthihongphuc/actions/workflows/ci.yml) | 39 `pytest` + SVG XML + Strict Leak Guard |
+| [nthihongphuc.github.io](https://github.com/nthihongphuc/nthihongphuc.github.io) | [![Deploy](https://github.com/nthihongphuc/nthihongphuc.github.io/actions/workflows/deploy.yml/badge.svg)](https://github.com/nthihongphuc/nthihongphuc.github.io/actions/workflows/deploy.yml) | Astro 5 + Vitest + `astro check` + Dist Verify + GitHub Pages |
+| [pg-ha-pitr-observability-lab](https://github.com/nthihongphuc/pg-ha-pitr-observability-lab) | [![CI](https://github.com/nthihongphuc/pg-ha-pitr-observability-lab/actions/workflows/ci.yml/badge.svg)](https://github.com/nthihongphuc/pg-ha-pitr-observability-lab/actions/workflows/ci.yml) | 9 `pytest` + `pg_rewind` / PITR / Prom / Grafana guards |
+| [dataops-cdc-platform-blueprint](https://github.com/nthihongphuc/dataops-cdc-platform-blueprint) | [![CI](https://github.com/nthihongphuc/dataops-cdc-platform-blueprint/actions/workflows/dataops-ci.yml/badge.svg)](https://github.com/nthihongphuc/dataops-cdc-platform-blueprint/actions/workflows/dataops-ci.yml) | 40 `pytest` + Zero-Downtime Linter (`ZD001–ZD007`) + Data Contracts |
+| [mssql-to-pg-parity-kit](https://github.com/nthihongphuc/mssql-to-pg-parity-kit) | [![CI](https://github.com/nthihongphuc/mssql-to-pg-parity-kit/actions/workflows/ci.yml/badge.svg)](https://github.com/nthihongphuc/mssql-to-pg-parity-kit/actions/workflows/ci.yml) | 84 `pytest` + Read-Only Live Capturer + 13 `sqlglot` Queries |
+| [mssql-wave-migration-kit](https://github.com/nthihongphuc/mssql-wave-migration-kit) | [![CI](https://github.com/nthihongphuc/mssql-wave-migration-kit/actions/workflows/ci.yml/badge.svg)](https://github.com/nthihongphuc/mssql-wave-migration-kit/actions/workflows/ci.yml) | 54 `pytest` + LPT Cutover Estimator + PowerShell AST |
+| [db-ops-automation-airflow](https://github.com/nthihongphuc/db-ops-automation-airflow) | [![CI](https://github.com/nthihongphuc/db-ops-automation-airflow/actions/workflows/ci.yml/badge.svg)](https://github.com/nthihongphuc/db-ops-automation-airflow/actions/workflows/ci.yml) | 48 `pytest` + Standalone Triage CLI + Airflow DAG AST |
+| [oracle-dba-security-tuning-lab](https://github.com/nthihongphuc/oracle-dba-security-tuning-lab) | [![CI](https://github.com/nthihongphuc/oracle-dba-security-tuning-lab/actions/workflows/ci.yml/badge.svg)](https://github.com/nthihongphuc/oracle-dba-security-tuning-lab/actions/workflows/ci.yml) | 53 `pytest` + Security, OLTP Tuning, RMAN & Day-2 Diagnostics |
+| [nthihongphuc](https://github.com/nthihongphuc/nthihongphuc) | [![CI](https://github.com/nthihongphuc/nthihongphuc/actions/workflows/ci.yml/badge.svg)](https://github.com/nthihongphuc/nthihongphuc/actions/workflows/ci.yml) | 39 `pytest` + 18 SVG XML + Strict Leak Guard |
 
 ```bash
 python scripts/pre_push_leak_guard.py --target . --strict
