@@ -1,92 +1,127 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/console-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="assets/console-light.svg" />
-  <img alt="Nguyễn Thị Hồng Phúc — Database Administrator · DataOps & Data Platform" src="assets/console-dark.svg" width="880" />
-</picture>
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="assets/hero-light.svg" />
+    <img alt="Nguyễn Thị Hồng Phúc — Database Administrator · DataOps & Data Platform" src="assets/hero-dark.svg" width="100%" />
+  </picture>
+</div>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/nthphuc/">LinkedIn</a> &nbsp;·&nbsp;
-  <a href="mailto:nthphuc0503@gmail.com">nthphuc0503@gmail.com</a> &nbsp;·&nbsp;
-  <a href="#featured-engineering-work">6 Flagship Repositories</a> &nbsp;·&nbsp;
-  <a href="https://github.com/nthihongphuc/nthihongphuc/actions/workflows/ci.yml">CI Passing</a> &nbsp;·&nbsp;
-  <a href="LICENSE">MIT License</a>
+  <a href="https://www.linkedin.com/in/nthphuc/"><img src="https://img.shields.io/badge/LinkedIn-nthphuc-0A66C2?style=flat-square&labelColor=161B22&logo=linkedin&logoColor=white" alt="LinkedIn" height="24" /></a>&nbsp;
+  <a href="mailto:nthphuc0503@gmail.com"><img src="https://img.shields.io/badge/Email-nthphuc0503%40gmail.com-0284C7?style=flat-square&labelColor=161B22&logo=gmail&logoColor=white" alt="Email" height="24" /></a>&nbsp;
+  <a href="https://github.com/nthihongphuc?tab=repositories"><img src="https://img.shields.io/badge/Portfolio-6_Live_Flagships-6366F1?style=flat-square&labelColor=161B22&logo=github&logoColor=white" alt="Portfolio" height="24" /></a>&nbsp;
+  <a href="https://github.com/nthihongphuc/nthihongphuc/actions/workflows/ci.yml"><img src="https://img.shields.io/badge/CI-7%2F7_Passing-10B981?style=flat-square&labelColor=161B22&logo=githubactions&logoColor=white" alt="CI Status" height="24" /></a>
 </p>
 
-> I design, operate, and automate stateful data systems—focusing on **production reliability, zero-downtime schema evolution, high-availability failover & PITR, and real-time OLTP-to-OLAP pipelines** across SQL Server, PostgreSQL, Oracle, and ClickHouse.
+### Featured Portfolio
 
----
+*Click any project card below to explore architecture diagrams, Docker labs, runbooks, and automated test suites.*
 
-### Featured Engineering Work
+<p align="center">
+  <a href="https://github.com/nthihongphuc/pg-ha-pitr-observability-lab">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="assets/cards/card-1-pgha-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="assets/cards/card-1-pgha-light.svg" />
+      <img alt="pg-ha-pitr-observability-lab" src="assets/cards/card-1-pgha-dark.svg" width="48.8%" />
+    </picture>
+  </a>
+  &nbsp;
+  <a href="https://github.com/nthihongphuc/dataops-cdc-platform-blueprint">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="assets/cards/card-2-cdc-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="assets/cards/card-2-cdc-light.svg" />
+      <img alt="dataops-cdc-platform-blueprint" src="assets/cards/card-2-cdc-dark.svg" width="48.8%" />
+    </picture>
+  </a>
+</p>
 
-Each repository below is built clean-room, verified end-to-end on real containerized engines, and gated by automated CI.
+<p align="center">
+  <a href="https://github.com/nthihongphuc/mssql-to-pg-parity-kit">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="assets/cards/card-3-parity-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="assets/cards/card-3-parity-light.svg" />
+      <img alt="mssql-to-pg-parity-kit" src="assets/cards/card-3-parity-dark.svg" width="48.8%" />
+    </picture>
+  </a>
+  &nbsp;
+  <a href="https://github.com/nthihongphuc/mssql-wave-migration-kit">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="assets/cards/card-4-waves-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="assets/cards/card-4-waves-light.svg" />
+      <img alt="mssql-wave-migration-kit" src="assets/cards/card-4-waves-dark.svg" width="48.8%" />
+    </picture>
+  </a>
+</p>
 
-| Repository | Operational Guarantee & Verified Result | CI |
-| :--- | :--- | :---: |
-| [**`pg-ha-pitr-observability-lab`**](https://github.com/nthihongphuc/pg-ha-pitr-observability-lab)<br/><sub>PostgreSQL 16 · PgBouncer · pgBackRest · Prometheus · Grafana</sub> | Primary/Standby streaming HA (`0` lag), `1,666 TPS` @ 120 clients (`0%` errors), `pgBackRest` PITR (`6.82s` RTO / `0` RPO), failover (`1.47s` RTO, TL `1→2`), 10/10 Grafana panels live. | [![CI](https://github.com/nthihongphuc/pg-ha-pitr-observability-lab/actions/workflows/ci.yml/badge.svg)](https://github.com/nthihongphuc/pg-ha-pitr-observability-lab/actions/workflows/ci.yml) |
-| [**`dataops-cdc-platform-blueprint`**](https://github.com/nthihongphuc/dataops-cdc-platform-blueprint)<br/><sub>Liquibase · Debezium · Redpanda · ClickHouse · dbt</sub> | Zero-downtime DDL linter (`ZD001–ZD006`), `443ms` live CDC (`INSERT`/`UPDATE`/`DELETE` + LSN ordering), `42/42` `dbt-clickhouse` checks + `4/4` freshness, live OLTP↔OLAP YAML contracts. | [![CI](https://github.com/nthihongphuc/dataops-cdc-platform-blueprint/actions/workflows/dataops-ci.yml/badge.svg)](https://github.com/nthihongphuc/dataops-cdc-platform-blueprint/actions/workflows/dataops-ci.yml) |
-| [**`mssql-to-pg-parity-kit`**](https://github.com/nthihongphuc/mssql-to-pg-parity-kit)<br/><sub>SQL Server · PostgreSQL · Python · sqlglot</sub> | Immutable-snapshot heterogeneous migration parity across 5 layers (Naming, Structure, Exact-Decimal Data, Routines, Security), 13 read-only catalog queries, and PostgreSQL audit ledger. | [![CI](https://github.com/nthihongphuc/mssql-to-pg-parity-kit/actions/workflows/ci.yml/badge.svg)](https://github.com/nthihongphuc/mssql-to-pg-parity-kit/actions/workflows/ci.yml) |
-| [**`mssql-wave-migration-kit`**](https://github.com/nthihongphuc/mssql-wave-migration-kit)<br/><sub>SQL Server · PowerShell · dbatools 2.x · Python</sub> | Read-only DMV collector, cross-DB dependency graph & Tarjan SCC cycle detection, human-approved `waves.yml` gate, and AST-verified `dbatools` tail-log cutover scripts. | [![CI](https://github.com/nthihongphuc/mssql-wave-migration-kit/actions/workflows/ci.yml/badge.svg)](https://github.com/nthihongphuc/mssql-wave-migration-kit/actions/workflows/ci.yml) |
-| [**`db-ops-automation-airflow`**](https://github.com/nthihongphuc/db-ops-automation-airflow)<br/><sub>Apache Airflow · SQL Server · PostgreSQL · Python</sub> | Automated health checks, `RESOURCE_SEMAPHORE` memory grant reports, `ONLINE = ON (WAIT_AT_LOW_PRIORITY)` index maintenance, and PostgreSQL vacuum / invalid-index advisor. | [![CI](https://github.com/nthihongphuc/db-ops-automation-airflow/actions/workflows/ci.yml/badge.svg)](https://github.com/nthihongphuc/db-ops-automation-airflow/actions/workflows/ci.yml) |
-| [**`oracle-dba-security-tuning-lab`**](https://github.com/nthihongphuc/oracle-dba-security-tuning-lab)<br/><sub>Oracle 23ai Free · PL/SQL · VPD · Unified Audit · RMAN</sub> | Hardened PDB RBAC (`DBMS_ASSERT`), Shared-Pool-friendly VPD (`SYS_CONTEXT`), rolling Unified Audit purge, lock-ordered OLTP concurrency & `DBMS_XPLAN` benchmarks, and RMAN PITR runbook. | [![CI](https://github.com/nthihongphuc/oracle-dba-security-tuning-lab/actions/workflows/ci.yml/badge.svg)](https://github.com/nthihongphuc/oracle-dba-security-tuning-lab/actions/workflows/ci.yml) |
+<p align="center">
+  <a href="https://github.com/nthihongphuc/db-ops-automation-airflow">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="assets/cards/card-5-airflow-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="assets/cards/card-5-airflow-light.svg" />
+      <img alt="db-ops-automation-airflow" src="assets/cards/card-5-airflow-dark.svg" width="48.8%" />
+    </picture>
+  </a>
+  &nbsp;
+  <a href="https://github.com/nthihongphuc/oracle-dba-security-tuning-lab">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="assets/cards/card-6-oracle-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="assets/cards/card-6-oracle-light.svg" />
+      <img alt="oracle-dba-security-tuning-lab" src="assets/cards/card-6-oracle-dark.svg" width="48.8%" />
+    </picture>
+  </a>
+</p>
 
----
+### Architecture Ecosystem
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/arch-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="assets/arch-light.svg" />
+    <img alt="End-to-End DBA, DataOps & Data Platform Architecture" src="assets/arch-dark.svg" width="100%" />
+  </picture>
+</div>
 
 ### Technical Stack
 
-| Layer | Core Capabilities |
-| :--- | :--- |
-| **OLTP & Relational** | Microsoft SQL Server (DMVs, Query Store, Always On, `dbatools`) · PostgreSQL 16 (Streaming & Logical Replication, PgBouncer, MVCC/Autovacuum) · Oracle 19c / 23ai (CDB/PDB, VPD, Unified Auditing, RMAN) |
-| **OLAP & Streaming** | ClickHouse (`ReplacingMergeTree`, Kafka Engine, Materialized Views) · Debezium (`pgoutput` CDC) · Redpanda / Kafka · `dbt-core` & `dbt-clickhouse` |
-| **DataOps & Governance** | Liquibase Multi-Env CI/CD · `sqlglot` Zero-Downtime DDL Linting · YAML Data Contracts · OLTP↔OLAP Reconciliation · Pre-Push Secret/IP Guard |
-| **Reliability & Automation** | `pgBackRest` PITR · Prometheus, `postgres_exporter`, Grafana, Alertmanager · Apache Airflow · Python 3.12 (`pytest`) · PowerShell · Docker Compose · GitHub Actions |
-
----
-
-### Portfolio Architecture
-
-```mermaid
-flowchart TB
-    subgraph S1 ["1. Migration & Schema Governance"]
-        direction LR
-        M1["mssql-wave-migration-kit\nDMV Graph · Waves · dbatools"]
-        M2["mssql-to-pg-parity-kit\nImmutable Snapshots · 5-Layer Audit"]
-    end
-
-    subgraph S2 ["2. Production DBA, HA & Security"]
-        direction LR
-        D1["pg-ha-pitr-observability-lab\nPG16 HA · PgBouncer · pgBackRest · Grafana"]
-        D2["db-ops-automation-airflow\nMSSQL & PG Health · Index/Vacuum Ops"]
-        D3["oracle-dba-security-tuning-lab\nOracle 23ai · VPD · Audit · RMAN"]
-    end
-
-    subgraph S3 ["3. DataOps & Real-Time Platform"]
-        direction LR
-        P1["dataops-cdc-platform-blueprint\nLiquibase CI/CD → Debezium → Redpanda → ClickHouse → dbt → Contracts"]
-    end
-
-    S1 --> S2 --> S3
-```
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="assets/stack-light.svg" />
+    <img alt="Technical Stack Matrix" src="assets/stack-dark.svg" width="100%" />
+  </picture>
+</div>
 
 ---
 
 <details>
-<summary><strong>Operating Principles</strong> — Read-Only First · Idempotent Automation · Evidence-Based Tuning · Least Privilege</summary>
+<summary><strong>Live CI Matrix &amp; Security Tooling</strong> — 7/7 GitHub Actions Workflows + Pre-Push Leak Guard</summary>
 
-1. **Read-Only First** — Inspect catalog metadata, dependency graphs, wait events, execution plans, and lock chains via non-intrusive read-only queries before mutating any database state.
-2. **Idempotent Automation** — Every migration wave, Airflow DAG task, PITR drill, and schema deployment is safely re-runnable and protected by explicit pre-flight gates.
-3. **Evidence-Based Tuning** — Diagnose bottlenecks with concrete before/after telemetry—wait statistics, logical reads, bloat ratios, `DBMS_XPLAN` / `EXPLAIN (ANALYZE, BUFFERS)`, and live failover timings.
-4. **Least Privilege & Zero-Leak Hygiene** — Scoped service roles (`pg_monitor`, `STATS_USERS`, `DBMS_ASSERT`), row-level VPD & Unified Auditing, and strict pre-push secret/private-IP scanning across every repo.
+<br/>
+
+| Repository | Live CI | Test Suite |
+| :--- | :---: | :--- |
+| [`nthihongphuc`](https://github.com/nthihongphuc/nthihongphuc) | [![CI](https://github.com/nthihongphuc/nthihongphuc/actions/workflows/ci.yml/badge.svg)](https://github.com/nthihongphuc/nthihongphuc/actions/workflows/ci.yml) | 39 `pytest` + SVG XML + Strict Leak Guard |
+| [`pg-ha-pitr-observability-lab`](https://github.com/nthihongphuc/pg-ha-pitr-observability-lab) | [![CI](https://github.com/nthihongphuc/pg-ha-pitr-observability-lab/actions/workflows/ci.yml/badge.svg)](https://github.com/nthihongphuc/pg-ha-pitr-observability-lab/actions/workflows/ci.yml) | 9 `pytest` + Docker Compose + Prom/Grafana guards |
+| [`dataops-cdc-platform-blueprint`](https://github.com/nthihongphuc/dataops-cdc-platform-blueprint) | [![CI](https://github.com/nthihongphuc/dataops-cdc-platform-blueprint/actions/workflows/dataops-ci.yml/badge.svg)](https://github.com/nthihongphuc/dataops-cdc-platform-blueprint/actions/workflows/dataops-ci.yml) | 35 `pytest` + Zero-Downtime Linter + Data Contracts |
+| [`mssql-to-pg-parity-kit`](https://github.com/nthihongphuc/mssql-to-pg-parity-kit) | [![CI](https://github.com/nthihongphuc/mssql-to-pg-parity-kit/actions/workflows/ci.yml/badge.svg)](https://github.com/nthihongphuc/mssql-to-pg-parity-kit/actions/workflows/ci.yml) | 63 `pytest` + 13 `sqlglot` Catalog Queries + CLI |
+| [`mssql-wave-migration-kit`](https://github.com/nthihongphuc/mssql-wave-migration-kit) | [![CI](https://github.com/nthihongphuc/mssql-wave-migration-kit/actions/workflows/ci.yml/badge.svg)](https://github.com/nthihongphuc/mssql-wave-migration-kit/actions/workflows/ci.yml) | 27 `pytest` + PowerShell AST + CLI Generator |
+| [`db-ops-automation-airflow`](https://github.com/nthihongphuc/db-ops-automation-airflow) | [![CI](https://github.com/nthihongphuc/db-ops-automation-airflow/actions/workflows/ci.yml/badge.svg)](https://github.com/nthihongphuc/db-ops-automation-airflow/actions/workflows/ci.yml) | 35 `pytest` + Airflow DAG AST + `sqlglot` |
+| [`oracle-dba-security-tuning-lab`](https://github.com/nthihongphuc/oracle-dba-security-tuning-lab) | [![CI](https://github.com/nthihongphuc/oracle-dba-security-tuning-lab/actions/workflows/ci.yml/badge.svg)](https://github.com/nthihongphuc/oracle-dba-security-tuning-lab/actions/workflows/ci.yml) | 40 `pytest` + Oracle Security/XPLAN/RMAN Hygiene |
+
+```bash
+# Built-in zero-dependency Pre-Push Security Scanner (scripts/pre_push_leak_guard.py)
+python scripts/pre_push_leak_guard.py --target . --strict
+python -m pytest -v
+```
 
 </details>
 
 <details>
-<summary><strong>Included Security Tooling</strong> — Pre-Push Leak Guard (<code>scripts/pre_push_leak_guard.py</code>)</summary>
+<summary><strong>Operating Principles</strong> — Read-Only First · Idempotent Automation · Evidence-Based Tuning · Least Privilege</summary>
 
-Zero-dependency Python 3.10+ scanner enforced across all portfolio repositories before push and in CI. Blocks commits (exit `1`) on sensitive files (`.env`, `*.bak`, `*.kdbx`, `*.pem`, `.pgpass`), hardcoded credentials/URIs, RFC 1918 private IPs, and runtime-supplied confidential blocklists (`--blocklist-file`).
-
-```bash
-python scripts/pre_push_leak_guard.py --target . --strict
-python -m pytest -v
-```
+1. **Read-Only First** — Inspect catalog metadata, dependency graphs, wait events, execution plans, and lock chains before mutating any database state.
+2. **Idempotent Automation** — Every migration wave, Airflow DAG task, PITR drill, and schema deployment is safely re-runnable and gated by pre-flight checks.
+3. **Evidence-Based Tuning** — Diagnose bottlenecks with live before/after telemetry—wait stats, logical reads, bloat ratios, `DBMS_XPLAN` / `EXPLAIN (ANALYZE, BUFFERS)`, and measured RTO/RPO.
+4. **Least Privilege & Zero-Leak Hygiene** — Scoped service roles (`pg_monitor`, `STATS_USERS`, `DBMS_ASSERT`), VPD & Unified Auditing, and strict pre-push secret/private-IP scanning.
 
 </details>

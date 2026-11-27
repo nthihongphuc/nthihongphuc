@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="432" height="190" viewBox="0 0 432 190" role="img" aria-labelledby="card-3-parity-light-t card-3-parity-light-d">
+  <title id="card-3-parity-light-t">mssql-to-pg-parity-kit — MIGRATION · RECONCILIATION</title>
+  <desc id="card-3-parity-light-d">Immutable-snapshot SQL Server → PostgreSQL 5-layer parity engine with canonical-token matching &amp; PG audit ledger. 5-Layer Audit · 13 Read-Only Catalog Queries · 63 Tests</desc>
+
+  <defs>
+    <linearGradient id="bg-card-3-parity-light" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#F8FAFC"/>
+    </linearGradient>
+    <radialGradient id="glow-card-3-parity-light" cx="92%" cy="10%" r="55%">
+      <stop offset="0%" stop-color="#6366F1" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#F8FAFC" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="clip-card-3-parity-light">
+      <rect x="1" y="1" width="430" height="188" rx="12"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#clip-card-3-parity-light)">
+    <rect x="0" y="0" width="432" height="190" fill="url(#bg-card-3-parity-light)"/>
+    <rect x="0" y="0" width="432" height="190" fill="url(#glow-card-3-parity-light)"/>
+    <!-- Subtle top accent bar -->
+    <rect x="0" y="0" width="432" height="2.8" fill="#4F46E5"/>
+
+    <!-- Header Row: Icon + Category + CI PASS Pill -->
+    <g transform="translate(20, 18)">
+      <rect x="0" y="0" width="28" height="28" rx="7" fill="#EEF2FF" stroke="#C7D2FE" stroke-width="1"/>
+      <path d="M8.5 11 H19.5 M16.5 8 L19.5 11 L16.5 14" fill="none" stroke="#4F46E5" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M19.5 17 H8.5 M11.5 14 L8.5 17 L11.5 20" fill="none" stroke="#4F46E5" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <text x="58" y="36" fill="#4338CA" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.2" font-weight="600" letter-spacing="0.6">MIGRATION · RECONCILIATION</text>
+
+    <!-- Top-right CI PASS pill -->
+    <rect x="336" y="21" width="76" height="21" rx="10.5" fill="#ECFDF5" stroke="#A7F3D0" stroke-width="1"/>
+    <circle cx="348" cy="31.5" r="3" fill="#10B981"/>
+    <text x="356" y="35" fill="#047857" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5" font-weight="600">CI PASS</text>
+
+    <!-- Repo Title -->
+    <text x="20" y="72" fill="#0F172A" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="700" letter-spacing="-0.2">mssql-to-pg-parity-kit</text>
+    <text x="412" y="71" text-anchor="end" fill="#64748B" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="600">↗</text>
+
+    <!-- Crisp 2-line Description -->
+    <text x="20" y="93" fill="#475569" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.8">Immutable-snapshot SQL Server → PostgreSQL 5-layer parity</text>
+    <text x="20" y="109" fill="#475569" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.8">engine with canonical-token matching &amp; PG audit ledger.</text>
+
+    <!-- Quantified Operational Guarantee Strip -->
+    <rect x="20" y="121" width="392" height="25" rx="6" fill="#EEF2FF" stroke="#C7D2FE" stroke-width="0.9"/>
+    <text x="30" y="137.5" fill="#4338CA" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" font-weight="600">▸ 5-Layer Audit · 13 Read-Only Catalog Queries · 63 Tests</text>
+
+    <!-- Bottom Tech Pills -->
+    <rect x="20" y="156" width="83" height="20" rx="5" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="0.9"/><text x="61.5" y="169.5" text-anchor="middle" fill="#334155" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10">SQL Server</text><rect x="110" y="156" width="83" height="20" rx="5" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="0.9"/><text x="151.5" y="169.5" text-anchor="middle" fill="#334155" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10">PostgreSQL</text><rect x="200" y="156" width="63" height="20" rx="5" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="0.9"/><text x="231.5" y="169.5" text-anchor="middle" fill="#334155" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10">sqlglot</text><rect x="270" y="156" width="57" height="20" rx="5" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="0.9"/><text x="298.5" y="169.5" text-anchor="middle" fill="#334155" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10">Python</text>
+  </g>
+
+  <rect x="1" y="1" width="430" height="188" rx="12" fill="none" stroke="#CBD5E1" stroke-width="1"/>
+</svg>

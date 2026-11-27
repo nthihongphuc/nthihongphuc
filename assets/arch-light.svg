@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="226" viewBox="0 0 880 226" role="img" aria-labelledby="arch-light-t arch-light-d">
+  <title id="arch-light-t">End-to-End DBA, DataOps &amp; Data Platform Architecture</title>
+  <desc id="arch-light-d">Three-stage architecture connecting Migration Governance, Production DBA HA &amp; Security, and Real-Time CDC DataOps Platform, backed by Pre-Push Security Guard.</desc>
+
+  <defs>
+    <linearGradient id="a-bg-light" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#F8FAFC"/>
+    </linearGradient>
+    <clipPath id="a-clip-light">
+      <rect x="1" y="1" width="878" height="224" rx="12"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#a-clip-light)">
+    <rect x="0" y="0" width="880" height="226" fill="url(#a-bg-light)"/>
+
+    <!-- Stage 1: Migration & Cutover -->
+    <rect x="18" y="18" width="256" height="150" rx="10" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1"/>
+    <rect x="18" y="18" width="256" height="3" rx="1.5" fill="#4F46E5"/>
+    <text x="32" y="40" fill="#4338CA" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.2" font-weight="700" letter-spacing="0.6">01 · MIGRATION &amp; CUTOVER</text>
+
+    <rect x="30" y="54" width="232" height="46" rx="7" fill="#F5F3FF" stroke="#DDD6FE" stroke-width="1"/>
+    <text x="42" y="73" fill="#0F172A" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.2" font-weight="700">mssql-wave-migration-kit</text>
+    <text x="42" y="90" fill="#475569" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5">DMV Graph · Waves · dbatools 2.x</text>
+
+    <rect x="30" y="110" width="232" height="46" rx="7" fill="#EEF2FF" stroke="#C7D2FE" stroke-width="1"/>
+    <text x="42" y="129" fill="#0F172A" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.2" font-weight="700">mssql-to-pg-parity-kit</text>
+    <text x="42" y="146" fill="#475569" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5">Immutable Snapshots · 5-Layer Audit</text>
+
+    <!-- Arrow 1 -> 2 -->
+    <line x1="274" y1="93" x2="306" y2="93" stroke="#4F46E5" stroke-width="1.8" stroke-dasharray="4 3"/>
+    <polygon points="303,89 311,93 303,97" fill="#059669"/>
+
+    <!-- Stage 2: Production DBA, HA & Security -->
+    <rect x="312" y="18" width="256" height="150" rx="10" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1"/>
+    <rect x="312" y="18" width="256" height="3" rx="1.5" fill="#059669"/>
+    <text x="326" y="40" fill="#047857" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.2" font-weight="700" letter-spacing="0.6">02 · CORE DBA, HA &amp; SECURITY</text>
+
+    <rect x="324" y="52" width="232" height="32" rx="6" fill="#ECFDF5" stroke="#A7F3D0" stroke-width="1"/>
+    <text x="334" y="72" fill="#0F172A" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" font-weight="600">pg-ha-pitr-observability-lab</text>
+
+    <rect x="324" y="90" width="232" height="32" rx="6" fill="#FFFBEB" stroke="#FDE68A" stroke-width="1"/>
+    <text x="334" y="110" fill="#0F172A" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" font-weight="600">db-ops-automation-airflow</text>
+
+    <rect x="324" y="128" width="232" height="32" rx="6" fill="#FFF1F2" stroke="#FECDD3" stroke-width="1"/>
+    <text x="334" y="148" fill="#0F172A" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" font-weight="600">oracle-dba-security-tuning-lab</text>
+
+    <!-- Arrow 2 -> 3 -->
+    <line x1="568" y1="93" x2="600" y2="93" stroke="#059669" stroke-width="1.8" stroke-dasharray="4 3"/>
+    <polygon points="597,89 605,93 597,97" fill="#0284C7"/>
+
+    <!-- Stage 3: DataOps & Real-Time Platform -->
+    <rect x="606" y="18" width="256" height="150" rx="10" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1"/>
+    <rect x="606" y="18" width="256" height="3" rx="1.5" fill="#0284C7"/>
+    <text x="620" y="40" fill="#0369A1" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.2" font-weight="700" letter-spacing="0.6">03 · DATAOPS &amp; REAL-TIME CDC</text>
+
+    <rect x="618" y="54" width="232" height="102" rx="7" fill="#F0F9FF" stroke="#BAE6FD" stroke-width="1"/>
+    <text x="630" y="74" fill="#0F172A" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.2" font-weight="700">dataops-cdc-platform-blueprint</text>
+    <text x="630" y="96" fill="#334155" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.3">▸ Liquibase + sqlglot DDL Lint</text>
+    <text x="630" y="115" fill="#334155" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.3">▸ PG16 → Debezium → Redpanda</text>
+    <text x="630" y="134" fill="#334155" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.3">▸ ClickHouse + dbt + Contracts</text>
+
+    <!-- Foundation Security Bar -->
+    <rect x="18" y="180" width="844" height="30" rx="7" fill="#ECFDF5" stroke="#A7F3D0" stroke-width="1"/>
+    <circle cx="34" cy="195" r="3.5" fill="#10B981"/>
+    <text x="46" y="199" fill="#047857" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.8" font-weight="600">SECURITY FOUNDATION · pre_push_leak_guard.py</text>
+    <text x="848" y="199" text-anchor="end" fill="#475569" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5">Blocks secrets, RFC 1918 IPs &amp; dumps · 7/7 GitHub Actions CI Passing</text>
+  </g>
+
+  <rect x="1" y="1" width="878" height="224" rx="12" fill="none" stroke="#CBD5E1" stroke-width="1"/>
+</svg>
