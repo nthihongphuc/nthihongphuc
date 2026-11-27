@@ -16,7 +16,7 @@ concurrency:
 
 jobs:
   verify:
-    name: Test, SVG Validation & Security Guard
+    name: Tests & Pre-Push Security Guard
     runs-on: ubuntu-latest
 
     steps:
@@ -33,19 +33,6 @@ jobs:
         run: |
           python -m pip install --upgrade pip
           pip install -r requirements.txt
-
-      - name: Validate SVG vector assets
-        run: |
-          python - <<'EOF'
-          import glob
-          import xml.etree.ElementTree as ET
-
-          files = sorted(glob.glob("assets/**/*.svg", recursive=True))
-          assert len(files) >= 18, f"Expected 18 SVGs, found {len(files)}"
-          for path in files:
-              ET.parse(path)
-              print(f"SVG OK: {path}")
-          EOF
 
       - name: Run unit test suite
         run: pytest -v

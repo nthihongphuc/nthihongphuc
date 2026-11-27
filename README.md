@@ -1,127 +1,65 @@
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="assets/hero-light.svg" />
-    <img alt="Nguyễn Thị Hồng Phúc — Database Administrator · DataOps & Data Platform" src="assets/hero-dark.svg" width="100%" />
-  </picture>
-</div>
+### Hi, I'm Phúc (`@nthihongphuc`)
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/nthphuc/"><img src="https://img.shields.io/badge/LinkedIn-nthphuc-0A66C2?style=flat-square&labelColor=161B22&logo=linkedin&logoColor=white" alt="LinkedIn" height="24" /></a>&nbsp;
-  <a href="mailto:nthphuc0503@gmail.com"><img src="https://img.shields.io/badge/Email-nthphuc0503%40gmail.com-0284C7?style=flat-square&labelColor=161B22&logo=gmail&logoColor=white" alt="Email" height="24" /></a>&nbsp;
-  <a href="https://github.com/nthihongphuc?tab=repositories"><img src="https://img.shields.io/badge/Portfolio-6_Live_Flagships-6366F1?style=flat-square&labelColor=161B22&logo=github&logoColor=white" alt="Portfolio" height="24" /></a>&nbsp;
-  <a href="https://github.com/nthihongphuc/nthihongphuc/actions/workflows/ci.yml"><img src="https://img.shields.io/badge/CI-7%2F7_Passing-10B981?style=flat-square&labelColor=161B22&logo=githubactions&logoColor=white" alt="CI Status" height="24" /></a>
-</p>
+Database Administrator based in Ho Chi Minh City, Vietnam — working day-to-day with **SQL Server** and **PostgreSQL**, expanding into **Oracle**, and building **DataOps / ClickHouse** pipelines.
 
-### Featured Portfolio
-
-*Click any project card below to explore architecture diagrams, Docker labs, runbooks, and automated test suites.*
-
-<p align="center">
-  <a href="https://github.com/nthihongphuc/pg-ha-pitr-observability-lab">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="assets/cards/card-1-pgha-dark.svg" />
-      <source media="(prefers-color-scheme: light)" srcset="assets/cards/card-1-pgha-light.svg" />
-      <img alt="pg-ha-pitr-observability-lab" src="assets/cards/card-1-pgha-dark.svg" width="48.8%" />
-    </picture>
-  </a>
-  &nbsp;
-  <a href="https://github.com/nthihongphuc/dataops-cdc-platform-blueprint">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="assets/cards/card-2-cdc-dark.svg" />
-      <source media="(prefers-color-scheme: light)" srcset="assets/cards/card-2-cdc-light.svg" />
-      <img alt="dataops-cdc-platform-blueprint" src="assets/cards/card-2-cdc-dark.svg" width="48.8%" />
-    </picture>
-  </a>
-</p>
-
-<p align="center">
-  <a href="https://github.com/nthihongphuc/mssql-to-pg-parity-kit">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="assets/cards/card-3-parity-dark.svg" />
-      <source media="(prefers-color-scheme: light)" srcset="assets/cards/card-3-parity-light.svg" />
-      <img alt="mssql-to-pg-parity-kit" src="assets/cards/card-3-parity-dark.svg" width="48.8%" />
-    </picture>
-  </a>
-  &nbsp;
-  <a href="https://github.com/nthihongphuc/mssql-wave-migration-kit">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="assets/cards/card-4-waves-dark.svg" />
-      <source media="(prefers-color-scheme: light)" srcset="assets/cards/card-4-waves-light.svg" />
-      <img alt="mssql-wave-migration-kit" src="assets/cards/card-4-waves-dark.svg" width="48.8%" />
-    </picture>
-  </a>
-</p>
-
-<p align="center">
-  <a href="https://github.com/nthihongphuc/db-ops-automation-airflow">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="assets/cards/card-5-airflow-dark.svg" />
-      <source media="(prefers-color-scheme: light)" srcset="assets/cards/card-5-airflow-light.svg" />
-      <img alt="db-ops-automation-airflow" src="assets/cards/card-5-airflow-dark.svg" width="48.8%" />
-    </picture>
-  </a>
-  &nbsp;
-  <a href="https://github.com/nthihongphuc/oracle-dba-security-tuning-lab">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="assets/cards/card-6-oracle-dark.svg" />
-      <source media="(prefers-color-scheme: light)" srcset="assets/cards/card-6-oracle-light.svg" />
-      <img alt="oracle-dba-security-tuning-lab" src="assets/cards/card-6-oracle-dark.svg" width="48.8%" />
-    </picture>
-  </a>
-</p>
-
-### Architecture Ecosystem
-
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/arch-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="assets/arch-light.svg" />
-    <img alt="End-to-End DBA, DataOps & Data Platform Architecture" src="assets/arch-dark.svg" width="100%" />
-  </picture>
-</div>
-
-### Technical Stack
-
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="assets/stack-light.svg" />
-    <img alt="Technical Stack Matrix" src="assets/stack-dark.svg" width="100%" />
-  </picture>
-</div>
+Most of my production work lives in private company repositories. This profile is where I keep clean-room labs, migration tooling, and operational scripts built around problems I actually run into: safe cutovers, replication & recovery drills, zero-downtime schema changes, and keeping OLTP systems predictable under load.
 
 ---
 
+### Projects
+
+#### High Availability, Recovery & Operations
+- **[pg-ha-pitr-observability-lab](https://github.com/nthihongphuc/pg-ha-pitr-observability-lab)** — Reproducible PostgreSQL 16 Primary/Standby lab with PgBouncer transaction pooling, `pgBackRest` full/incremental PITR and failover drills, plus Prometheus, Alertmanager, and Grafana dashboards.  
+  `PostgreSQL 16` · `PgBouncer` · `pgBackRest` · `Prometheus` · `Grafana` · `Docker`
+- **[db-ops-automation-airflow](https://github.com/nthihongphuc/db-ops-automation-airflow)** — Apache Airflow DAGs and standalone Python evaluators for SQL Server instance health, memory grant pressure, online index maintenance (`WAIT_AT_LOW_PRIORITY`), and PostgreSQL vacuum & invalid-index advisories.  
+  `Apache Airflow` · `SQL Server` · `PostgreSQL` · `Python`
+- **[oracle-dba-security-tuning-lab](https://github.com/nthihongphuc/oracle-dba-security-tuning-lab)** — Containerized Oracle 23ai Free PDB lab covering least-privilege RBAC (`DBMS_ASSERT`), VPD cursor sharing (`SYS_CONTEXT`), Unified Auditing with rolling purge jobs, OLTP lock-ordering & `DBMS_XPLAN` tuning, and RMAN PITR runbooks.  
+  `Oracle 23ai` · `PL/SQL` · `VPD` · `RMAN` · `Docker`
+
+#### Migrations, DataOps & Real-Time CDC
+- **[dataops-cdc-platform-blueprint](https://github.com/nthihongphuc/dataops-cdc-platform-blueprint)** — End-to-end DataOps pipeline combining Liquibase migrations, a `sqlglot` zero-downtime DDL linter, real-time CDC from PostgreSQL via Debezium & Redpanda into ClickHouse (`ReplacingMergeTree`), `dbt-clickhouse` models, and YAML data contracts.  
+  `PostgreSQL 16` · `Debezium` · `Redpanda` · `ClickHouse` · `dbt` · `Liquibase`
+- **[mssql-to-pg-parity-kit](https://github.com/nthihongphuc/mssql-to-pg-parity-kit)** — Offline migration verification kit using frozen read-only snapshots to compare SQL Server and PostgreSQL across naming, structure, data aggregates, routines, and grants, logging results to a PostgreSQL audit schema.  
+  `SQL Server` · `PostgreSQL` · `Python` · `sqlglot`
+- **[mssql-wave-migration-kit](https://github.com/nthihongphuc/mssql-wave-migration-kit)** — Read-only SQL Server DMV collector that maps cross-database dependencies, proposes DBA-approved migration waves, and generates syntax-checked `dbatools` PowerShell cutover scripts.  
+  `SQL Server` · `PowerShell` · `dbatools` · `Python`
+
+---
+
+### Day-to-Day Stack
+
+- **Databases**: SQL Server (DMVs, Query Store, Always On, `dbatools`), PostgreSQL 16 (Streaming & Logical Replication, PgBouncer, `pgBackRest`), Oracle 19c/23ai (PDB, VPD, RMAN), ClickHouse
+- **DataOps & Streaming**: Liquibase, `sqlglot`, Debezium, Redpanda/Kafka, `dbt-clickhouse`, YAML Data Contracts
+- **Automation & Monitoring**: Python (`pytest`), PowerShell, Bash, Apache Airflow, Prometheus, Grafana, Alertmanager, Docker Compose, GitHub Actions
+
+---
+
+### Notes & Utilities
+
+This profile repository also holds [`scripts/pre_push_leak_guard.py`](scripts/pre_push_leak_guard.py), a zero-dependency Python scanner I run locally and in CI before publishing repos to catch accidental `.env` files, database dumps, hardcoded credentials, or RFC 1918 IPs.
+
 <details>
-<summary><strong>Live CI Matrix &amp; Security Tooling</strong> — 7/7 GitHub Actions Workflows + Pre-Push Leak Guard</summary>
+<summary>CI status across repositories &amp; leak-guard usage</summary>
 
 <br/>
 
-| Repository | Live CI | Test Suite |
-| :--- | :---: | :--- |
-| [`nthihongphuc`](https://github.com/nthihongphuc/nthihongphuc) | [![CI](https://github.com/nthihongphuc/nthihongphuc/actions/workflows/ci.yml/badge.svg)](https://github.com/nthihongphuc/nthihongphuc/actions/workflows/ci.yml) | 39 `pytest` + SVG XML + Strict Leak Guard |
-| [`pg-ha-pitr-observability-lab`](https://github.com/nthihongphuc/pg-ha-pitr-observability-lab) | [![CI](https://github.com/nthihongphuc/pg-ha-pitr-observability-lab/actions/workflows/ci.yml/badge.svg)](https://github.com/nthihongphuc/pg-ha-pitr-observability-lab/actions/workflows/ci.yml) | 9 `pytest` + Docker Compose + Prom/Grafana guards |
-| [`dataops-cdc-platform-blueprint`](https://github.com/nthihongphuc/dataops-cdc-platform-blueprint) | [![CI](https://github.com/nthihongphuc/dataops-cdc-platform-blueprint/actions/workflows/dataops-ci.yml/badge.svg)](https://github.com/nthihongphuc/dataops-cdc-platform-blueprint/actions/workflows/dataops-ci.yml) | 35 `pytest` + Zero-Downtime Linter + Data Contracts |
-| [`mssql-to-pg-parity-kit`](https://github.com/nthihongphuc/mssql-to-pg-parity-kit) | [![CI](https://github.com/nthihongphuc/mssql-to-pg-parity-kit/actions/workflows/ci.yml/badge.svg)](https://github.com/nthihongphuc/mssql-to-pg-parity-kit/actions/workflows/ci.yml) | 63 `pytest` + 13 `sqlglot` Catalog Queries + CLI |
-| [`mssql-wave-migration-kit`](https://github.com/nthihongphuc/mssql-wave-migration-kit) | [![CI](https://github.com/nthihongphuc/mssql-wave-migration-kit/actions/workflows/ci.yml/badge.svg)](https://github.com/nthihongphuc/mssql-wave-migration-kit/actions/workflows/ci.yml) | 27 `pytest` + PowerShell AST + CLI Generator |
-| [`db-ops-automation-airflow`](https://github.com/nthihongphuc/db-ops-automation-airflow) | [![CI](https://github.com/nthihongphuc/db-ops-automation-airflow/actions/workflows/ci.yml/badge.svg)](https://github.com/nthihongphuc/db-ops-automation-airflow/actions/workflows/ci.yml) | 35 `pytest` + Airflow DAG AST + `sqlglot` |
-| [`oracle-dba-security-tuning-lab`](https://github.com/nthihongphuc/oracle-dba-security-tuning-lab) | [![CI](https://github.com/nthihongphuc/oracle-dba-security-tuning-lab/actions/workflows/ci.yml/badge.svg)](https://github.com/nthihongphuc/oracle-dba-security-tuning-lab/actions/workflows/ci.yml) | 40 `pytest` + Oracle Security/XPLAN/RMAN Hygiene |
+| Repository | Workflow |
+| :--- | :--- |
+| [pg-ha-pitr-observability-lab](https://github.com/nthihongphuc/pg-ha-pitr-observability-lab) | [![CI](https://github.com/nthihongphuc/pg-ha-pitr-observability-lab/actions/workflows/ci.yml/badge.svg)](https://github.com/nthihongphuc/pg-ha-pitr-observability-lab/actions/workflows/ci.yml) |
+| [dataops-cdc-platform-blueprint](https://github.com/nthihongphuc/dataops-cdc-platform-blueprint) | [![CI](https://github.com/nthihongphuc/dataops-cdc-platform-blueprint/actions/workflows/dataops-ci.yml/badge.svg)](https://github.com/nthihongphuc/dataops-cdc-platform-blueprint/actions/workflows/dataops-ci.yml) |
+| [mssql-to-pg-parity-kit](https://github.com/nthihongphuc/mssql-to-pg-parity-kit) | [![CI](https://github.com/nthihongphuc/mssql-to-pg-parity-kit/actions/workflows/ci.yml/badge.svg)](https://github.com/nthihongphuc/mssql-to-pg-parity-kit/actions/workflows/ci.yml) |
+| [mssql-wave-migration-kit](https://github.com/nthihongphuc/mssql-wave-migration-kit) | [![CI](https://github.com/nthihongphuc/mssql-wave-migration-kit/actions/workflows/ci.yml/badge.svg)](https://github.com/nthihongphuc/mssql-wave-migration-kit/actions/workflows/ci.yml) |
+| [db-ops-automation-airflow](https://github.com/nthihongphuc/db-ops-automation-airflow) | [![CI](https://github.com/nthihongphuc/db-ops-automation-airflow/actions/workflows/ci.yml/badge.svg)](https://github.com/nthihongphuc/db-ops-automation-airflow/actions/workflows/ci.yml) |
+| [oracle-dba-security-tuning-lab](https://github.com/nthihongphuc/oracle-dba-security-tuning-lab) | [![CI](https://github.com/nthihongphuc/oracle-dba-security-tuning-lab/actions/workflows/ci.yml/badge.svg)](https://github.com/nthihongphuc/oracle-dba-security-tuning-lab/actions/workflows/ci.yml) |
+| [nthihongphuc](https://github.com/nthihongphuc/nthihongphuc) | [![CI](https://github.com/nthihongphuc/nthihongphuc/actions/workflows/ci.yml/badge.svg)](https://github.com/nthihongphuc/nthihongphuc/actions/workflows/ci.yml) |
 
 ```bash
-# Built-in zero-dependency Pre-Push Security Scanner (scripts/pre_push_leak_guard.py)
 python scripts/pre_push_leak_guard.py --target . --strict
 python -m pytest -v
 ```
 
 </details>
 
-<details>
-<summary><strong>Operating Principles</strong> — Read-Only First · Idempotent Automation · Evidence-Based Tuning · Least Privilege</summary>
+---
 
-1. **Read-Only First** — Inspect catalog metadata, dependency graphs, wait events, execution plans, and lock chains before mutating any database state.
-2. **Idempotent Automation** — Every migration wave, Airflow DAG task, PITR drill, and schema deployment is safely re-runnable and gated by pre-flight checks.
-3. **Evidence-Based Tuning** — Diagnose bottlenecks with live before/after telemetry—wait stats, logical reads, bloat ratios, `DBMS_XPLAN` / `EXPLAIN (ANALYZE, BUFFERS)`, and measured RTO/RPO.
-4. **Least Privilege & Zero-Leak Hygiene** — Scoped service roles (`pg_monitor`, `STATS_USERS`, `DBMS_ASSERT`), VPD & Unified Auditing, and strict pre-push secret/private-IP scanning.
-
-</details>
+Reach me on [LinkedIn](https://www.linkedin.com/in/nthphuc/) or via email at [nthphuc0503@gmail.com](mailto:nthphuc0503@gmail.com).
