@@ -1,18 +1,18 @@
 # Nguyễn Thị Hồng Phúc (`@nthihongphuc`)
 
-### Database Administrator | SQL Server • PostgreSQL • Oracle
+### Database Administrator | DataOps & Data Platform | SQL Server • PostgreSQL • Oracle • ClickHouse
 
-Mid-level Database Administrator focused on **reliable database migrations**, **proactive performance tuning**, **high-availability operations**, **database security**, and **idempotent DBA automation** across Microsoft SQL Server, PostgreSQL, and Oracle Database environments.
+Mid-level Database Administrator & DataOps / Data Platform Engineer focused on **reliable database migrations**, **high-availability & PITR resilience**, **real-time CDC & analytical pipelines**, **zero-downtime schema CI/CD**, and **proactive multi-engine observability** across Microsoft SQL Server, PostgreSQL, Oracle Database, and ClickHouse.
 
 ---
 
-## Core DBA Domains
+## Core Engineering Domains
 
-- **Migration Engineering** — Dependency-aware wave planning, heterogeneous SQL Server → PostgreSQL schema/data parity auditing, and gated cutover automation.
-- **Proactive Monitoring & Performance Tuning** — Wait-statistics & Query Store analysis, buffer pool / memory sizing, index hygiene, PostgreSQL MVCC/autovacuum tuning, and Oracle OLTP concurrency optimization.
-- **High Availability, Backup & Recovery** — RPO/RTO-driven backup verification, point-in-time recovery (PITR), SQL Server AG/Log Shipping operations, and Oracle RMAN disaster recovery drills.
-- **Database Security & Compliance** — Least-privilege RBAC, Oracle VPD & Unified Auditing, credential hygiene, and automated pre-push secret/leak scanning.
-- **DBA Automation & Platform Ops** — Reproducible operational tooling built with Python, PowerShell (`dbatools`), Apache Airflow, Docker, and Git/CI-CD.
+- **Migration Engineering** — Dependency-aware SQL Server wave planning (`dbatools`), heterogeneous SQL Server → PostgreSQL immutable-snapshot parity auditing, and gated cutover automation.
+- **High Availability, Backup & Observability (DBRE)** — PostgreSQL Streaming Replication & failover drills, PgBouncer transaction pooling, `pgBackRest` & Oracle RMAN point-in-time recovery (PITR), and Prometheus/Grafana/Alertmanager SRE stacks.
+- **DataOps & Zero-Downtime CI/CD** — Liquibase multi-environment delivery, `sqlglot` zero-downtime DDL linting in GitHub Actions, YAML Data Contracts, and automated OLTP↔OLAP reconciliation.
+- **Real-Time Data Platform & Analytics** — PostgreSQL WAL logical replication → Debezium → Redpanda → ClickHouse (`ReplacingMergeTree`) streaming ingestion with containerized `dbt-clickhouse` staging/mart transformations.
+- **Database Security & Automation** — Least-privilege RBAC, Oracle VPD (`SYS_CONTEXT`) & Unified Auditing, Apache Airflow operational automation, and automated pre-push secret/leak scanning.
 
 ---
 
@@ -20,13 +20,22 @@ Mid-level Database Administrator focused on **reliable database migrations**, **
 
 ```mermaid
 flowchart LR
-    A["Discovery & Wave Planning (mssql-wave-migration-kit)"] --> B["Heterogeneous Parity & Audit (mssql-to-pg-parity-kit)"]
-    B --> C["Automated Health & Maintenance (db-ops-automation-airflow)"]
-    C --> D["Security, Tuning & RMAN DR (oracle-dba-security-tuning-lab)"]
-    G["Pre-Push Security Guard (pre_push_leak_guard.py)"] -. "Blocks secrets, private IPs & disallowed files" .-> A
-    G -.-> B
-    G -.-> C
-    G -.-> D
+    subgraph Migration ["Migration & Cutover"]
+        A["Wave Planning & dbatools (mssql-wave-migration-kit)"]
+        B["Immutable Parity & Audit (mssql-to-pg-parity-kit)"]
+    end
+    subgraph DBRE ["Core DBA & DBRE Operations"]
+        C["Airflow Health & Maintenance (db-ops-automation-airflow)"]
+        D["PG HA, PgBouncer, PITR & Prom/Grafana (pg-ha-pitr-observability-lab)"]
+        E["Oracle 23ai Security, Tuning & RMAN (oracle-dba-security-tuning-lab)"]
+    end
+    subgraph DataPlatform ["DataOps & Real-Time Platform"]
+        F["Liquibase CI/CD + Debezium CDC -> ClickHouse + dbt (dataops-cdc-platform-blueprint)"]
+    end
+    G["Pre-Push Security Guard (pre_push_leak_guard.py)"] -. "Blocks secrets, private IPs & disallowed files" .-> Migration
+    G -.-> DBRE
+    G -.-> DataPlatform
+    Migration --> DBRE --> DataPlatform
 ```
 
 ---
@@ -35,21 +44,23 @@ flowchart LR
 
 | Layer | Technologies & Capabilities |
 | :--- | :--- |
-| **Primary RDBMS** | **Microsoft SQL Server** (T-SQL, DMVs, Query Store, Always On / Backup & Restore, Extended Events, `dbatools`) • **PostgreSQL** (PL/pgSQL, `pg_stat_*`, Autovacuum/Bloat & MVCC tuning, Logical Replication, `pg_dump`/`pg_basebackup`) |
-| **Expanding RDBMS** | **Oracle Database 19c / 23ai** (CDB/PDB architecture, RBAC, Virtual Private Database, Unified Auditing, Execution Plans & Bind Variables, RMAN Backup & Recovery) |
-| **Automation & Orchestration** | **Python 3.10+** (`pytest`, CLI tooling, metadata/parity engines) • **PowerShell & `dbatools`** • **Apache Airflow** (scheduled DB health & maintenance DAGs) |
-| **Infrastructure & Delivery** | **Docker & Docker Compose** (reproducible multi-engine labs) • **Git / GitHub Actions CI** • **Pre-push Security Scanning** |
+| **Primary RDBMS** | **Microsoft SQL Server** (T-SQL, DMVs, Query Store, Always On / Backup & Restore, `dbatools`) • **PostgreSQL 16** (PL/pgSQL, Streaming & Logical Replication, PgBouncer, `pgBackRest` PITR, Autovacuum/Bloat & MVCC tuning) |
+| **Expanding RDBMS & OLAP** | **Oracle Database 19c / 23ai** (CDB/PDB, RBAC, `DBMS_ASSERT`, VPD, Unified Auditing, `DBMS_XPLAN`, RMAN) • **ClickHouse** (`ReplacingMergeTree`, Kafka Engine, Materialized Views, real-time analytics) |
+| **DataOps & Streaming** | **Debezium** (PostgreSQL `pgoutput` CDC) • **Redpanda / Kafka** • **`dbt-core` & `dbt-clickhouse`** • **Liquibase** • **Zero-Downtime DDL Linting** • **YAML Data Contracts** |
+| **Automation, Monitoring & CI/CD** | **Python 3.10+** (`pytest`, `sqlglot`, CLI tooling) • **PowerShell & `dbatools`** • **Apache Airflow** • **Prometheus, `postgres_exporter`, Grafana, Alertmanager** • **Docker Compose & GitHub Actions** |
 
 ---
 
-## Featured Portfolio Projects
+## Featured Portfolio Projects (6 Flagship Repositories)
 
-| Repository | Focus Area | Highlights |
-| :--- | :--- | :--- |
-| [**`mssql-to-pg-parity-kit`**](https://github.com/nthihongphuc/mssql-to-pg-parity-kit) | Heterogeneous Migration Validation | Immutable-snapshot SQL Server → PostgreSQL parity framework with canonical-token matching, 13 `sqlglot`-verified read-only catalog queries, 5-layer comparators (Naming, Structure, Exact-Decimal Data, Routines, Security), and a PostgreSQL `migration_audit` ledger. |
-| [**`mssql-wave-migration-kit`**](https://github.com/nthihongphuc/mssql-wave-migration-kit) | Dependency-Aware Wave Migration | Read-only DMV collector → cross-DB dependency graph & Tarjan SCC cycle detection → human-approved `waves.yml` gate → PowerShell AST-verified `dbatools` 2.x cutover generator (tail-log `NORECOVERY`, `-Continue`, Agent prerequisites, `DBCC CHECKDB`). |
-| [**`db-ops-automation-airflow`**](https://github.com/nthihongphuc/db-ops-automation-airflow) | Automated Multi-Engine DB Ops | Apache Airflow DAGs & decoupled Python evaluators for SQL Server (blocking chains, `RESOURCE_SEMAPHORE` memory grants, `ONLINE = ON (WAIT_AT_LOW_PRIORITY)` index maintenance) and PostgreSQL (cache/XID/standby-safe lag health, vacuum & invalid-index advisor). |
-| [**`oracle-dba-security-tuning-lab`**](https://github.com/nthihongphuc/oracle-dba-security-tuning-lab) | Oracle 23ai Security, Tuning & DR | Containerized Oracle 23ai PDB lab featuring `DBMS_ASSERT` privilege delegation, Shared-Pool-friendly VPD (`SYS_CONTEXT`), Unified Auditing + rolling watermark purge, lock-ordered OLTP concurrency & `DBMS_XPLAN` tuning, and RMAN PITR DR runbooks. |
+| # | Repository | Role Focus | Highlights (Live-Verified) |
+| :---: | :--- | :--- | :--- |
+| 1 | [**`mssql-to-pg-parity-kit`**](https://github.com/nthihongphuc/mssql-to-pg-parity-kit) | DBA • Migration • DataOps | Immutable-snapshot SQL Server → PostgreSQL parity engine with canonical-token matching, 13 `sqlglot`-verified read-only catalog queries, 5-layer comparators (Naming, Structure, Exact-Decimal Data, Routines, Security), and a PostgreSQL `migration_audit` ledger. |
+| 2 | [**`mssql-wave-migration-kit`**](https://github.com/nthihongphuc/mssql-wave-migration-kit) | SQL Server DBA • DBRE | Read-only DMV collector → cross-DB dependency graph & Tarjan SCC cycle detection → human-approved `waves.yml` gate → PowerShell AST-verified `dbatools` 2.x cutover generator (tail-log `NORECOVERY`, `-Continue`, Agent prerequisites, `DBCC CHECKDB`). |
+| 3 | [**`db-ops-automation-airflow`**](https://github.com/nthihongphuc/db-ops-automation-airflow) | DBA • DataOps | Apache Airflow DAGs & decoupled Python evaluators for SQL Server (blocking chains, `RESOURCE_SEMAPHORE` memory grants, `ONLINE = ON (WAIT_AT_LOW_PRIORITY)` index maintenance) and PostgreSQL (cache/XID/standby-safe lag health, vacuum & invalid-index advisor). |
+| 4 | [**`pg-ha-pitr-observability-lab`**](https://github.com/nthihongphuc/pg-ha-pitr-observability-lab) | Mid–Senior DBA • DBRE | Containerized PostgreSQL 16 Primary/Standby HA lab with PgBouncer (120c > `max_connections=100` at 0% error), `pgBackRest` PITR drill (RTO `6.82s` / RPO `0`), Failover drill (Timeline `1→2`, RTO `1.47s`), and Prometheus + Alertmanager + 10-panel Grafana SRE stack. |
+| 5 | [**`dataops-cdc-platform-blueprint`**](https://github.com/nthihongphuc/dataops-cdc-platform-blueprint) | DataOps • Data Platform | End-to-end Zero-Downtime Liquibase CI/CD (`sqlglot` linter `ZD001–ZD006` + GitHub Actions), live sub-second CDC (`PG16 → Debezium → Redpanda → ClickHouse ReplacingMergeTree`), containerized `dbt-clickhouse` (`42/42` models & tests + `4/4` freshness), and live OLTP↔OLAP YAML Data Contracts. |
+| 6 | [**`oracle-dba-security-tuning-lab`**](https://github.com/nthihongphuc/oracle-dba-security-tuning-lab) | Oracle DBA | Containerized Oracle 23ai PDB lab featuring `DBMS_ASSERT` privilege delegation, Shared-Pool-friendly VPD (`SYS_CONTEXT`), Unified Auditing + rolling watermark purge, lock-ordered OLTP concurrency & `DBMS_XPLAN` tuning, and RMAN PITR DR runbooks. |
 
 ---
 
