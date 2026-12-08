@@ -17,59 +17,102 @@
 
 ### Selected Portfolio
 
-<p align="center">
-  <a href="https://github.com/nthihongphuc/pg-ha-pitr-observability-lab">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="assets/cards/card-1-pgha-dark.svg" />
-      <source media="(prefers-color-scheme: light)" srcset="assets/cards/card-1-pgha-light.svg" />
-      <img alt="pg-ha-pitr-observability-lab" src="assets/cards/card-1-pgha-dark.svg" width="48.8%" />
-    </picture>
-  </a>
-  &nbsp;
-  <a href="https://github.com/nthihongphuc/dataops-cdc-platform-blueprint">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="assets/cards/card-2-cdc-dark.svg" />
-      <source media="(prefers-color-scheme: light)" srcset="assets/cards/card-2-cdc-light.svg" />
-      <img alt="dataops-cdc-platform-blueprint" src="assets/cards/card-2-cdc-dark.svg" width="48.8%" />
-    </picture>
-  </a>
-</p>
+<sub>Six clean-room repositories with automated CI, live-verified drills, and full case studies at <a href="https://nthihongphuc.github.io/projects/">nthihongphuc.github.io/projects</a>.</sub>
 
-<p align="center">
-  <a href="https://github.com/nthihongphuc/mssql-to-pg-parity-kit">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="assets/cards/card-3-parity-dark.svg" />
-      <source media="(prefers-color-scheme: light)" srcset="assets/cards/card-3-parity-light.svg" />
-      <img alt="mssql-to-pg-parity-kit" src="assets/cards/card-3-parity-dark.svg" width="48.8%" />
-    </picture>
-  </a>
-  &nbsp;
-  <a href="https://github.com/nthihongphuc/mssql-wave-migration-kit">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="assets/cards/card-4-waves-dark.svg" />
-      <source media="(prefers-color-scheme: light)" srcset="assets/cards/card-4-waves-light.svg" />
-      <img alt="mssql-wave-migration-kit" src="assets/cards/card-4-waves-dark.svg" width="48.8%" />
-    </picture>
-  </a>
-</p>
-
-<p align="center">
-  <a href="https://github.com/nthihongphuc/db-ops-automation-airflow">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="assets/cards/card-5-airflow-dark.svg" />
-      <source media="(prefers-color-scheme: light)" srcset="assets/cards/card-5-airflow-light.svg" />
-      <img alt="db-ops-automation-airflow" src="assets/cards/card-5-airflow-dark.svg" width="48.8%" />
-    </picture>
-  </a>
-  &nbsp;
-  <a href="https://github.com/nthihongphuc/oracle-dba-security-tuning-lab">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="assets/cards/card-6-oracle-dark.svg" />
-      <source media="(prefers-color-scheme: light)" srcset="assets/cards/card-6-oracle-light.svg" />
-      <img alt="oracle-dba-security-tuning-lab" src="assets/cards/card-6-oracle-dark.svg" width="48.8%" />
-    </picture>
-  </a>
-</p>
+<table width="100%">
+  <tbody>
+    <tr>
+      <td width="50%" valign="top">
+        <a href="https://github.com/nthihongphuc/pg-ha-pitr-observability-lab">
+          <picture>
+            <source media="(prefers-color-scheme: dark)" srcset="assets/thumbs/thumb-1-pgha-dark.svg" />
+            <source media="(prefers-color-scheme: light)" srcset="assets/thumbs/thumb-1-pgha-light.svg" />
+            <img alt="PostgreSQL 16 HA, PgBouncer, pgBackRest PITR &amp; pg_rewind topology" src="assets/thumbs/thumb-1-pgha-dark.svg" width="100%" />
+          </picture>
+        </a>
+        <br/><br/>
+        <a href="https://github.com/nthihongphuc/pg-ha-pitr-observability-lab"><strong>pg-ha-pitr-observability-lab</strong></a><br/>
+        Streaming Primary/Standby cluster with PgBouncer transaction pooling, <code>pgBackRest</code> PITR, failover, <code>pg_rewind</code> rejoin, and Grafana observability.<br/><br/>
+        <code>1,666 TPS</code> &middot; <code>6.82s PITR</code> &middot; <code>1.47s failover</code> &middot; <code>6.45s rewind</code><br/>
+        <sub><a href="https://github.com/nthihongphuc/pg-ha-pitr-observability-lab">Source &#8599;</a> &nbsp;&middot;&nbsp; <a href="https://nthihongphuc.github.io/projects/pg-ha-pitr-observability-lab/">Case Study &#8599;</a> &nbsp;&middot;&nbsp; PG16 &middot; PgBouncer &middot; Prometheus</sub>
+      </td>
+      <td width="50%" valign="top">
+        <a href="https://github.com/nthihongphuc/dataops-cdc-platform-blueprint">
+          <picture>
+            <source media="(prefers-color-scheme: dark)" srcset="assets/thumbs/thumb-2-cdc-dark.svg" />
+            <source media="(prefers-color-scheme: light)" srcset="assets/thumbs/thumb-2-cdc-light.svg" />
+            <img alt="PostgreSQL to Debezium, Redpanda, ClickHouse &amp; dbt CDC pipeline" src="assets/thumbs/thumb-2-cdc-dark.svg" width="100%" />
+          </picture>
+        </a>
+        <br/><br/>
+        <a href="https://github.com/nthihongphuc/dataops-cdc-platform-blueprint"><strong>dataops-cdc-platform-blueprint</strong></a><br/>
+        Logical CDC from PostgreSQL to ClickHouse <code>ReplacingMergeTree</code> with Liquibase, <code>sqlglot</code> zero-downtime lint, <code>dbt</code> models, and YAML data contracts.<br/><br/>
+        <code>443.8ms CDC</code> &middot; <code>0-restart DDL</code> &middot; <code>42/42 dbt</code> &middot; <code>40 tests</code><br/>
+        <sub><a href="https://github.com/nthihongphuc/dataops-cdc-platform-blueprint">Source &#8599;</a> &nbsp;&middot;&nbsp; <a href="https://nthihongphuc.github.io/projects/dataops-cdc-platform-blueprint/">Case Study &#8599;</a> &nbsp;&middot;&nbsp; Debezium &middot; Redpanda &middot; ClickHouse</sub>
+      </td>
+    </tr>
+    <tr>
+      <td width="50%" valign="top">
+        <a href="https://github.com/nthihongphuc/mssql-to-pg-parity-kit">
+          <picture>
+            <source media="(prefers-color-scheme: dark)" srcset="assets/thumbs/thumb-3-parity-dark.svg" />
+            <source media="(prefers-color-scheme: light)" srcset="assets/thumbs/thumb-3-parity-light.svg" />
+            <img alt="SQL Server to PostgreSQL read-only snapshot parity workflow" src="assets/thumbs/thumb-3-parity-dark.svg" width="100%" />
+          </picture>
+        </a>
+        <br/><br/>
+        <a href="https://github.com/nthihongphuc/mssql-to-pg-parity-kit"><strong>mssql-to-pg-parity-kit</strong></a><br/>
+        Read-only 5-layer reconciliation across SQL Server and PostgreSQL via immutable JSON snapshots, canonical type mapping, and live capture CLI.<br/><br/>
+        <code>210.7ms capture</code> &middot; <code>13 RO queries</code> &middot; <code>84 tests</code><br/>
+        <sub><a href="https://github.com/nthihongphuc/mssql-to-pg-parity-kit">Source &#8599;</a> &nbsp;&middot;&nbsp; <a href="https://nthihongphuc.github.io/projects/mssql-to-pg-parity-kit/">Case Study &#8599;</a> &nbsp;&middot;&nbsp; Python &middot; sqlglot &middot; MSSQL &middot; PG</sub>
+      </td>
+      <td width="50%" valign="top">
+        <a href="https://github.com/nthihongphuc/mssql-wave-migration-kit">
+          <picture>
+            <source media="(prefers-color-scheme: dark)" srcset="assets/thumbs/thumb-4-waves-dark.svg" />
+            <source media="(prefers-color-scheme: light)" srcset="assets/thumbs/thumb-4-waves-light.svg" />
+            <img alt="SQL Server dependency graph and dbatools gated wave migration" src="assets/thumbs/thumb-4-waves-dark.svg" width="100%" />
+          </picture>
+        </a>
+        <br/><br/>
+        <a href="https://github.com/nthihongphuc/mssql-wave-migration-kit"><strong>mssql-wave-migration-kit</strong></a><br/>
+        Read-only DMV discovery, Tarjan SCC cross-DB dependency planner, LPT cutover SLA estimator, and AST-verified <code>dbatools</code> 2.x PowerShell scripts.<br/><br/>
+        <code>6/6 PS AST ok</code> &middot; <code>Tarjan SCC</code> &middot; <code>LPT SLA</code> &middot; <code>54 tests</code><br/>
+        <sub><a href="https://github.com/nthihongphuc/mssql-wave-migration-kit">Source &#8599;</a> &nbsp;&middot;&nbsp; <a href="https://nthihongphuc.github.io/projects/mssql-wave-migration-kit/">Case Study &#8599;</a> &nbsp;&middot;&nbsp; MSSQL &middot; dbatools &middot; PowerShell</sub>
+      </td>
+    </tr>
+    <tr>
+      <td width="50%" valign="top">
+        <a href="https://github.com/nthihongphuc/db-ops-automation-airflow">
+          <picture>
+            <source media="(prefers-color-scheme: dark)" srcset="assets/thumbs/thumb-5-airflow-dark.svg" />
+            <source media="(prefers-color-scheme: light)" srcset="assets/thumbs/thumb-5-airflow-light.svg" />
+            <img alt="Airflow DAGs and standalone DBA triage CLI architecture" src="assets/thumbs/thumb-5-airflow-dark.svg" width="100%" />
+          </picture>
+        </a>
+        <br/><br/>
+        <a href="https://github.com/nthihongphuc/db-ops-automation-airflow"><strong>db-ops-automation-airflow</strong></a><br/>
+        Scheduled multi-DBMS Airflow DAGs paired with a standalone incident-triage CLI for backup SLA checks, index tuning, and live PG bloat remediation.<br/><br/>
+        <code>34.62% &#8594; 0% bloat</code> &middot; <code>invalid idx drill</code> &middot; <code>48 tests</code><br/>
+        <sub><a href="https://github.com/nthihongphuc/db-ops-automation-airflow">Source &#8599;</a> &nbsp;&middot;&nbsp; <a href="https://nthihongphuc.github.io/projects/db-ops-automation-airflow/">Case Study &#8599;</a> &nbsp;&middot;&nbsp; Airflow &middot; CLI &middot; MSSQL &middot; PG16</sub>
+      </td>
+      <td width="50%" valign="top">
+        <a href="https://github.com/nthihongphuc/oracle-dba-security-tuning-lab">
+          <picture>
+            <source media="(prefers-color-scheme: dark)" srcset="assets/thumbs/thumb-6-oracle-dark.svg" />
+            <source media="(prefers-color-scheme: light)" srcset="assets/thumbs/thumb-6-oracle-light.svg" />
+            <img alt="Oracle 23ai Free PDB four-pillar architecture" src="assets/thumbs/thumb-6-oracle-dark.svg" width="100%" />
+          </picture>
+        </a>
+        <br/><br/>
+        <a href="https://github.com/nthihongphuc/oracle-dba-security-tuning-lab"><strong>oracle-dba-security-tuning-lab</strong></a><br/>
+        Four-pillar Oracle 23ai Free PDB lab covering <code>DBMS_ASSERT</code> RBAC, <code>SYS_CONTEXT</code> VPD, lock-ordered OLTP tuning, RMAN PITR, and <code>CON_ID</code> diagnostics.<br/><br/>
+        <code>4 PDB pillars</code> &middot; <code>VPD + XPLAN</code> &middot; <code>RMAN DR</code> &middot; <code>53 tests</code><br/>
+        <sub><a href="https://github.com/nthihongphuc/oracle-dba-security-tuning-lab">Source &#8599;</a> &nbsp;&middot;&nbsp; <a href="https://nthihongphuc.github.io/projects/oracle-dba-security-tuning-lab/">Case Study &#8599;</a> &nbsp;&middot;&nbsp; Oracle 23ai &middot; PL/SQL &middot; RMAN</sub>
+      </td>
+    </tr>
+  </tbody>
+</table>
 
 ### Architecture Overview
 
